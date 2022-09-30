@@ -32,7 +32,7 @@ In order to run the project, set the [R](https://github.com/BiodataAnalysisGroup
 source("UMIsProject.R")
 ```
 
-The project provides example input datasets and their outputs, for testing purposes. The folder [data](https://github.com/BiodataAnalysisGroup/UMIc/tree/master/data) includes example datasets for all three scenarios in their corresponding subfolders. Each subfolder icludes the fastq files and a Readme.md file with the parameter values, used to generate the files in folder [outputs](https://github.com/BiodataAnalysisGroup/UMIc/tree/master/outputs). The user must provide the input and output folders' filepaths. 
+The project provides example input datasets and their outputs, for testing purposes. The folder [data](https://github.com/biotechvana/UMIc/tree/master/data) includes example datasets for all three scenarios in their corresponding subfolders. Each subfolder icludes the fastq files and a Readme.md file with the parameter values, used to generate the files in folder [outputs](https://github.com/biotechvana/UMIc/tree/master/outputs). The user must provide the input and output folders' filepaths. 
 
 ### Outputs
 The output data are stored also in fastq files, named the same as the input files with an added ```_corrected``` suffix and the name of the folder can be provided by the user. The files contain the corrected sequences (without the UMI) and their quality. It is worth mentioning that the new sequence ID is constructed by combining the ID of one of the input sequences, that has that same UMI, and the UMI itself e.g.
